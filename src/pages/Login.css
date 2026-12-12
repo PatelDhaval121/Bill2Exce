@@ -1,0 +1,161 @@
+.account-login-page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 24px;
+  background: #f6f7fb;
+}
+
+.account-login-loading {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  color: #777b8d;
+  font-size: 14px;
+}
+
+.account-login-card {
+  width: min(100%, 430px);
+  padding: 32px;
+  border: 1px solid #e9eaf0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 16px 40px rgba(32, 36, 56, 0.08);
+}
+
+.account-login-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.account-login-brand-icon,
+.account-login-icon {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #6255e7;
+  color: #fff;
+}
+
+.account-login-brand strong,
+.account-login-brand small {
+  display: block;
+}
+
+.account-login-brand strong {
+  color: #202438;
+  font-size: 16px;
+}
+
+.account-login-brand small {
+  margin-top: 3px;
+  color: #9296a7;
+  font-size: 12px;
+}
+
+.account-login-icon {
+  width: 42px;
+  height: 42px;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  background: #eeecff;
+  color: #6255e7;
+}
+
+.account-login-card h1 {
+  margin: 0;
+  color: #202438;
+  font-size: 23px;
+}
+
+.account-login-description {
+  margin: 8px 0 22px;
+  color: #777b8d;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.account-login-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.account-login-card label {
+  color: #202438;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.account-login-card input {
+  width: 100%;
+  min-width: 0;
+  height: 46px;
+  padding: 0 12px;
+  border: 1px solid #dfe1e8;
+  border-radius: 8px;
+  outline: 0;
+  color: #202438;
+  font: inherit;
+}
+
+.account-login-card input:focus {
+  border-color: #8176ed;
+  box-shadow: 0 0 0 3px rgba(98, 85, 231, 0.12);
+}
+
+.account-login-card form button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 46px;
+  margin-top: 8px;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #6255e7;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.account-login-card form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.account-login-error {
+  margin: 0 0 16px;
+  padding: 11px 12px;
+  border: 1px solid #ffd4d0;
+  border-radius: 8px;
+  background: #fff1f0;
+  color: #b42318;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.account-login-footnote {
+  margin: 20px 0 0;
+  color: #9296a7;
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .account-login-page {
+    padding: 16px;
+  }
+
+  .account-login-card {
+    padding: 24px;
+  }
+}
